@@ -37,7 +37,7 @@
 
 ```text
 ├── README.md
-├── Dataset_Description.md    # full documentation
+├── Dataset_Description.md    # statistics, sources and licences
 ├── cleaned/                  # use this for training: one file per source
 ├── raw/                      # text before cleaning, same IDs
 └── reports/
@@ -92,7 +92,7 @@ Rule-based scripts, written with the help of an AI assistant, normalized Unicode
 
 Flagged rows were reviewed by the dataset owners; the other rows were not checked one by one during cleaning. The ChattoBan pairs were matched with the help of an AI assistant and have not been checked by a native speaker.
 
-See [Dataset_Description.md](Dataset_Description.md) for the full method, statistics and limitations.
+See [Dataset_Description.md](Dataset_Description.md) for statistics, sources and licences.
 
 ## Licence
 
